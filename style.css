@@ -1,12 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-*{
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Space Mono", monospace;
 }
 
-:root{
+:root {
     font-size: 62.5%;
     --jagged-ice: #C5E4E7;
     --white: #FFF;
@@ -19,17 +20,20 @@
     --water-leaf: #9FE8DF;
 
 }
-body{
+
+body {
     font-size: 1.6rem;
     background-color: var(--jagged-ice);
 }
-main{
+
+main {
     background-color: var(--white);
     padding: 3.2rem 2.4rem;
 
     border-radius: 2.5rem 2.5rem 0 0;
 }
-header{
+
+header {
     padding: 5rem;
     padding-bottom: 4rem;
 
@@ -37,25 +41,28 @@ header{
     justify-content: center;
 
 }
-.info{
+
+.info {
     padding-inline: 0.8rem;
 
-    div{
+    div {
         margin-bottom: 3.2rem;
     }
 
 
-    strong{
+    strong {
         color: var(--greyish-turquoise);
     }
-    .input-box{
+
+    .input-box {
         margin-top: .6rem;
         background: var(--squeeze);
         display: flex;
         align-items: center;
         padding: .6rem 1.8rem;
         border-radius: .5rem;
-        input{
+
+        input {
             border: none;
             background: transparent;
             text-align: right;
@@ -64,93 +71,99 @@ header{
             outline: none;
             font-weight: 700;
             color: var(--sherpa-blue);
-            
+
         }
 
-        input::placeholder{
+        input::placeholder {
             color: var(--sherpa-blue);
             opacity: 0.35;
         }
 
-        &:has(input:focus){
+        &:has(input:focus) {
             outline: 2px solid var(--topaz);
         }
     }
-    .tip{
-        div{
+
+    .tip {
+        div {
             margin-top: 1.6rem;
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 1.6rem;
-        
 
-        button{
-            font-size: 2.4rem;
-            background: var(--sherpa-blue);
-            color: var(--white);
-            font-weight: 700;
-            border: none;
-            padding-block: .6rem;
-            border-radius: .5rem;
-        }
-        .button-selected{
-            background: var(--topaz);
-        }
-       input{
-        width: 100%;
-        font-size: 2.4rem;
-        text-align: center;
-        border: none;
-        background: var(--squeeze);
-        border-radius: 0.5rem;
-        padding-block: .6rem;
-        font-weight: 700;
-        color: var(--sherpa-blue);
 
-        &::placeholder{
-            color: var(--beetle-green);
-        }
+            button {
+                font-size: 2.4rem;
+                background: var(--sherpa-blue);
+                color: var(--white);
+                font-weight: 700;
+                border: none;
+                padding-block: .6rem;
+                border-radius: .5rem;
+            }
 
-        &:focus{
-            outline: 2px solid var(--topaz);
+            .button-selected {
+                background: var(--topaz);
+            }
+
+            input {
+                width: 100%;
+                font-size: 2.4rem;
+                text-align: center;
+                border: none;
+                background: var(--squeeze);
+                border-radius: 0.5rem;
+                padding-block: .6rem;
+                font-weight: 700;
+                color: var(--sherpa-blue);
+
+                &::placeholder {
+                    color: var(--beetle-green);
+                }
+
+                &:focus {
+                    outline: 2px solid var(--topaz);
+                }
+            }
         }
-       }
-    }
     }
 }
 
-.results{
+.results {
     background: var(--sherpa-blue);
     border-radius: 1.5rem;
     padding: 2.4rem;
 
     .amount,
-    .total{
+    .total {
         display: flex;
         justify-content: space-between;
         align-items: center;
         margin-bottom: 2rem;
-        p{
+
+        p {
             color: var(--white);
             font-weight: 700;
-            
-            span{
+
+            span {
                 color: var(--regent-grey);
                 font-size: 1.3rem;
             }
         }
-        strong{
+
+        strong {
             color: var(--topaz);
             font-size: 3.2rem;
         }
-        
+
     }
-    button{
-        margin-top: 1.6rem;  
-        width: 100%;   
+
+    button {
+        margin-top: 1.6rem;
+        width: 100%;
         background: var(--topaz);
         border: none;
-        border-radius: .5rem;  
+        border-radius: .5rem;
         padding-block: .9rem;
         font-size: 2rem;
         color: var(--sherpa-blue);
@@ -160,16 +173,16 @@ header{
 }
 
 input::-webkit-inner-spin-button,
-    input::-webkit-outer-spin-button{
-       display: none; 
-    }
+input::-webkit-outer-spin-button {
+    display: none;
+}
 
-@media(min-width: 920px){
-    header{
+@media(min-width: 920px) {
+    header {
         margin-top: 5rem;
     }
 
-    main{
+    main {
         display: flex;
         max-width: 92rem;
         margin-inline: auto;
@@ -177,15 +190,16 @@ input::-webkit-inner-spin-button,
         border-radius: 2.5rem;
         gap: 4.8rem;
 
-        section{
+        section {
             width: 100%;
         }
     }
-    .info{
-        .tip div{
+
+    .info {
+        .tip div {
             grid-template-columns: repeat(3, 1fr);
 
-            button:hover{
+            button:hover {
                 background: var(--water-leaf);
                 cursor: pointer;
                 transition: .3s;
@@ -193,18 +207,19 @@ input::-webkit-inner-spin-button,
         }
     }
 
-    
-    .results{
+
+    .results {
         display: flex;
         flex-direction: column;
         justify-content: space-between;
         padding: 4rem;
+
         .amount strong,
-        .total strong{
+        .total strong {
             font-size: 4.8rem;
         }
 
-        button:hover{
+        button:hover {
             background: var(--water-leaf);
             transition: .3s;
             cursor: pointer;
